@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34031.279
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Invoicel", "Invoicel.csproj", "{65327F33-E2AA-4351-843B-77E191999C2B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{65327F33-E2AA-4351-843B-77E191999C2B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{65327F33-E2AA-4351-843B-77E191999C2B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{65327F33-E2AA-4351-843B-77E191999C2B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{65327F33-E2AA-4351-843B-77E191999C2B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BAD97872-F1C5-4441-9669-3F4CF026C35D}
+	EndGlobalSection
+EndGlobal

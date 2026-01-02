@@ -1,0 +1,422 @@
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\Invoicel\Invoicel\bin\Debug\net6.0-windows\Invoicel.exe
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\Invoicel\Invoicel\bin\Debug\net6.0-windows\Invoicel.deps.json
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\Invoicel\Invoicel\bin\Debug\net6.0-windows\Invoicel.runtimeconfig.json
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\Invoicel\Invoicel\bin\Debug\net6.0-windows\Invoicel.dll
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\Invoicel\Invoicel\bin\Debug\net6.0-windows\Invoicel.pdb
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\Invoicel\Invoicel\obj\Debug\net6.0-windows\Invoicel.Form1.resources
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\Invoicel\Invoicel\obj\Debug\net6.0-windows\Invoicel.csproj.GenerateResource.cache
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\Invoicel\Invoicel\obj\Debug\net6.0-windows\Invoicel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\Invoicel\Invoicel\obj\Debug\net6.0-windows\Invoicel.AssemblyInfoInputs.cache
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\Invoicel\Invoicel\obj\Debug\net6.0-windows\Invoicel.AssemblyInfo.cs
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\Invoicel\Invoicel\obj\Debug\net6.0-windows\Invoicel.csproj.CoreCompileInputs.cache
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\Invoicel\Invoicel\obj\Debug\net6.0-windows\Invoicel.dll
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\Invoicel\Invoicel\obj\Debug\net6.0-windows\refint\Invoicel.dll
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\Invoicel\Invoicel\obj\Debug\net6.0-windows\Invoicel.pdb
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\Invoicel\Invoicel\obj\Debug\net6.0-windows\Invoicel.genruntimeconfig.cache
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\Invoicel\Invoicel\obj\Debug\net6.0-windows\ref\Invoicel.dll
+C:\Users\claud\OneDrive\Documents\GitHub\Invoicel\Invoicel\bin\Debug\net6.0-windows\Invoicel.exe
+C:\Users\claud\OneDrive\Documents\GitHub\Invoicel\Invoicel\bin\Debug\net6.0-windows\Invoicel.deps.json
+C:\Users\claud\OneDrive\Documents\GitHub\Invoicel\Invoicel\bin\Debug\net6.0-windows\Invoicel.runtimeconfig.json
+C:\Users\claud\OneDrive\Documents\GitHub\Invoicel\Invoicel\bin\Debug\net6.0-windows\Invoicel.dll
+C:\Users\claud\OneDrive\Documents\GitHub\Invoicel\Invoicel\bin\Debug\net6.0-windows\Invoicel.pdb
+C:\Users\claud\OneDrive\Documents\GitHub\Invoicel\Invoicel\obj\Debug\net6.0-windows\Invoicel.Invoicel.resources
+C:\Users\claud\OneDrive\Documents\GitHub\Invoicel\Invoicel\obj\Debug\net6.0-windows\Invoicel.Properties.Resources.resources
+C:\Users\claud\OneDrive\Documents\GitHub\Invoicel\Invoicel\obj\Debug\net6.0-windows\Invoicel.csproj.GenerateResource.cache
+C:\Users\claud\OneDrive\Documents\GitHub\Invoicel\Invoicel\obj\Debug\net6.0-windows\Invoicel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\claud\OneDrive\Documents\GitHub\Invoicel\Invoicel\obj\Debug\net6.0-windows\Invoicel.AssemblyInfoInputs.cache
+C:\Users\claud\OneDrive\Documents\GitHub\Invoicel\Invoicel\obj\Debug\net6.0-windows\Invoicel.AssemblyInfo.cs
+C:\Users\claud\OneDrive\Documents\GitHub\Invoicel\Invoicel\obj\Debug\net6.0-windows\Invoicel.csproj.CoreCompileInputs.cache
+C:\Users\claud\OneDrive\Documents\GitHub\Invoicel\Invoicel\obj\Debug\net6.0-windows\Invoicel.dll
+C:\Users\claud\OneDrive\Documents\GitHub\Invoicel\Invoicel\obj\Debug\net6.0-windows\refint\Invoicel.dll
+C:\Users\claud\OneDrive\Documents\GitHub\Invoicel\Invoicel\obj\Debug\net6.0-windows\Invoicel.pdb
+C:\Users\claud\OneDrive\Documents\GitHub\Invoicel\Invoicel\obj\Debug\net6.0-windows\Invoicel.genruntimeconfig.cache
+C:\Users\claud\OneDrive\Documents\GitHub\Invoicel\Invoicel\obj\Debug\net6.0-windows\ref\Invoicel.dll
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\Projet\Invoicel\bin\Debug\net6.0-windows\Invoicel.exe
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\Projet\Invoicel\bin\Debug\net6.0-windows\Invoicel.deps.json
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\Projet\Invoicel\bin\Debug\net6.0-windows\Invoicel.runtimeconfig.json
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\Projet\Invoicel\bin\Debug\net6.0-windows\Invoicel.dll
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\Projet\Invoicel\bin\Debug\net6.0-windows\Invoicel.pdb
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\Projet\Invoicel\bin\Debug\net6.0-windows\ExcelDataReader.dll
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\Projet\Invoicel\obj\Debug\net6.0-windows\Invoicel.csproj.AssemblyReference.cache
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\Projet\Invoicel\obj\Debug\net6.0-windows\Invoicel.Invoicel.resources
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\Projet\Invoicel\obj\Debug\net6.0-windows\Invoicel.Properties.Resources.resources
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\Projet\Invoicel\obj\Debug\net6.0-windows\Invoicel.csproj.GenerateResource.cache
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\Projet\Invoicel\obj\Debug\net6.0-windows\Invoicel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\Projet\Invoicel\obj\Debug\net6.0-windows\Invoicel.AssemblyInfoInputs.cache
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\Projet\Invoicel\obj\Debug\net6.0-windows\Invoicel.AssemblyInfo.cs
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\Projet\Invoicel\obj\Debug\net6.0-windows\Invoicel.csproj.CoreCompileInputs.cache
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\Projet\Invoicel\obj\Debug\net6.0-windows\Invoicel.csproj.CopyComplete
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\Projet\Invoicel\obj\Debug\net6.0-windows\Invoicel.dll
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\Projet\Invoicel\obj\Debug\net6.0-windows\refint\Invoicel.dll
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\Projet\Invoicel\obj\Debug\net6.0-windows\Invoicel.pdb
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\Projet\Invoicel\obj\Debug\net6.0-windows\Invoicel.genruntimeconfig.cache
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\Projet\Invoicel\obj\Debug\net6.0-windows\ref\Invoicel.dll
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Invoicel.exe
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Invoicel.deps.json
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Invoicel.runtimeconfig.json
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Invoicel.dll
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Invoicel.pdb
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\ExcelDataReader.dll
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.csproj.AssemblyReference.cache
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Properties.Resources.resources
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Views.AnalyseScreen.resources
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Views.ComputingScreen.resources
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Views.DataScreen.resources
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Views.HistoryScreen.resources
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Invoicel.resources
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.csproj.GenerateResource.cache
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.AssemblyInfoInputs.cache
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.AssemblyInfo.cs
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.csproj.CoreCompileInputs.cache
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.csproj.CopyComplete
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.dll
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\refint\Invoicel.dll
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.pdb
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.genruntimeconfig.cache
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\ref\Invoicel.dll
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.dll
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\refint\Invoicel.dll
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.pdb
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Invoicel.exe
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Invoicel.deps.json
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Invoicel.runtimeconfig.json
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Invoicel.dll
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Invoicel.pdb
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\EPPlus.dll
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\EPPlus.Interfaces.dll
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\EPPlus.System.Drawing.dll
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\ExcelDataReader.dll
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.dll
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.Json.dll
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.Primitives.dll
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.IO.RecyclableMemoryStream.dll
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\System.Security.Cryptography.Pkcs.dll
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Security.Cryptography.Pkcs.dll
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.csproj.AssemblyReference.cache
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Properties.Resources.resources
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Views.AnalyseScreen.resources
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Views.ComputingScreen.resources
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Views.DataScreen.resources
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Views.HistoryScreen.resources
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Invoicel.resources
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.csproj.GenerateResource.cache
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.GeneratedMSBuildEditorConfig.editorconfig
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.AssemblyInfoInputs.cache
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.AssemblyInfo.cs
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.csproj.CoreCompileInputs.cache
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.csproj.CopyComplete
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.genruntimeconfig.cache
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\ref\Invoicel.dll
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\EPPlus.dll
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\EPPlus.Interfaces.dll
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\EPPlus.System.Drawing.dll
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.dll
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.Json.dll
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\System.Security.Cryptography.Pkcs.dll
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Security.Cryptography.Pkcs.dll
+D:\Projet B&D\Invoicel\bin\Debug\net6.0-windows\Invoicel.exe
+D:\Projet B&D\Invoicel\bin\Debug\net6.0-windows\Invoicel.deps.json
+D:\Projet B&D\Invoicel\bin\Debug\net6.0-windows\Invoicel.runtimeconfig.json
+D:\Projet B&D\Invoicel\bin\Debug\net6.0-windows\Invoicel.dll
+D:\Projet B&D\Invoicel\bin\Debug\net6.0-windows\Invoicel.pdb
+D:\Projet B&D\Invoicel\bin\Debug\net6.0-windows\EPPlus.dll
+D:\Projet B&D\Invoicel\bin\Debug\net6.0-windows\EPPlus.Interfaces.dll
+D:\Projet B&D\Invoicel\bin\Debug\net6.0-windows\EPPlus.System.Drawing.dll
+D:\Projet B&D\Invoicel\bin\Debug\net6.0-windows\ExcelDataReader.dll
+D:\Projet B&D\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.dll
+D:\Projet B&D\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Projet B&D\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\Projet B&D\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.Json.dll
+D:\Projet B&D\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\Projet B&D\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+D:\Projet B&D\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+D:\Projet B&D\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Projet B&D\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.Primitives.dll
+D:\Projet B&D\Invoicel\bin\Debug\net6.0-windows\Microsoft.IO.RecyclableMemoryStream.dll
+D:\Projet B&D\Invoicel\bin\Debug\net6.0-windows\Npgsql.dll
+D:\Projet B&D\Invoicel\bin\Debug\net6.0-windows\System.Security.Cryptography.Pkcs.dll
+D:\Projet B&D\Invoicel\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Security.Cryptography.Pkcs.dll
+D:\Projet B&D\Invoicel\obj\Debug\net6.0-windows\Invoicel.csproj.AssemblyReference.cache
+D:\Projet B&D\Invoicel\obj\Debug\net6.0-windows\Invoicel.Properties.Resources.resources
+D:\Projet B&D\Invoicel\obj\Debug\net6.0-windows\Invoicel.Views.AnalyseScreen.resources
+D:\Projet B&D\Invoicel\obj\Debug\net6.0-windows\Invoicel.Views.ComputingScreen.resources
+D:\Projet B&D\Invoicel\obj\Debug\net6.0-windows\Invoicel.Views.DataScreen.resources
+D:\Projet B&D\Invoicel\obj\Debug\net6.0-windows\Invoicel.Views.HistoryScreen.resources
+D:\Projet B&D\Invoicel\obj\Debug\net6.0-windows\Invoicel.Invoicel.resources
+D:\Projet B&D\Invoicel\obj\Debug\net6.0-windows\Invoicel.csproj.GenerateResource.cache
+D:\Projet B&D\Invoicel\obj\Debug\net6.0-windows\Invoicel.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projet B&D\Invoicel\obj\Debug\net6.0-windows\Invoicel.AssemblyInfoInputs.cache
+D:\Projet B&D\Invoicel\obj\Debug\net6.0-windows\Invoicel.AssemblyInfo.cs
+D:\Projet B&D\Invoicel\obj\Debug\net6.0-windows\Invoicel.csproj.CoreCompileInputs.cache
+D:\Projet B&D\Invoicel\obj\Debug\net6.0-windows\Invoicel.csproj.CopyComplete
+D:\Projet B&D\Invoicel\obj\Debug\net6.0-windows\Invoicel.dll
+D:\Projet B&D\Invoicel\obj\Debug\net6.0-windows\refint\Invoicel.dll
+D:\Projet B&D\Invoicel\obj\Debug\net6.0-windows\Invoicel.pdb
+D:\Projet B&D\Invoicel\obj\Debug\net6.0-windows\Invoicel.genruntimeconfig.cache
+D:\Projet B&D\Invoicel\obj\Debug\net6.0-windows\ref\Invoicel.dll
+C:\Users\barte\Downloads\BAC3-2023-PRJ-G1-main\Invoicel\obj\Debug\net6.0-windows\Invoicel.csproj.AssemblyReference.cache
+C:\Users\barte\Downloads\BAC3-2023-PRJ-G1-main\Invoicel\obj\Debug\net6.0-windows\Invoicel.dll
+C:\Users\barte\Downloads\BAC3-2023-PRJ-G1-main\Invoicel\obj\Debug\net6.0-windows\ref\Invoicel.dll
+C:\Users\barte\Downloads\BAC3-2023-PRJ-G1-main\Invoicel\obj\Debug\net6.0-windows\Invoicel.pdb
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Office.Interop.Excel.dll
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Office.Interop.Excel.dll
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.sourcelink.json
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\System.Data.OleDb.dll
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\System.Diagnostics.PerformanceCounter.dll
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\System.Security.Cryptography.ProtectedData.dll
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Data.OleDb.dll
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Diagnostics.PerformanceCounter.dll
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\System.Configuration.ConfigurationManager.dll
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\System.Data.OleDb.dll
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\System.Diagnostics.PerformanceCounter.dll
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\System.Security.Cryptography.ProtectedData.dll
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Data.OleDb.dll
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Diagnostics.PerformanceCounter.dll
+D:\michel\Ecole\Troisième\ProjetProjet3\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Views.Popup.CustomerUpdatePopUp.resources
+C:\Users\claud\OneDrive\Documents\GitHub\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Views.Popup.CustomerUpdatePopUp.resources
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Invoicel.exe
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Invoicel.deps.json
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Invoicel.runtimeconfig.json
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Invoicel.dll
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Invoicel.pdb
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\EPPlus.dll
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\EPPlus.Interfaces.dll
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\EPPlus.System.Drawing.dll
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\ExcelDataReader.dll
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.dll
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.Json.dll
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.Primitives.dll
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.IO.RecyclableMemoryStream.dll
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Office.Interop.Excel.dll
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\System.Configuration.ConfigurationManager.dll
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\System.Data.OleDb.dll
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\System.Diagnostics.PerformanceCounter.dll
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\System.Security.Cryptography.Pkcs.dll
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\System.Security.Cryptography.ProtectedData.dll
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Data.OleDb.dll
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Diagnostics.PerformanceCounter.dll
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Security.Cryptography.Pkcs.dll
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.csproj.AssemblyReference.cache
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Properties.Resources.resources
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Views.AnalyseScreen.resources
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Views.ComputingScreen.resources
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Views.DataScreen.resources
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Views.HistoryScreen.resources
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Invoicel.resources
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Views.Popup.CustomerUpdatePopUp.resources
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.csproj.GenerateResource.cache
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.GeneratedMSBuildEditorConfig.editorconfig
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.AssemblyInfoInputs.cache
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.AssemblyInfo.cs
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.csproj.CoreCompileInputs.cache
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.csproj.CopyComplete
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.dll
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\refint\Invoicel.dll
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.pdb
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.genruntimeconfig.cache
+C:\projetII\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\ref\Invoicel.dll
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Invoicel.exe
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Invoicel.deps.json
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Invoicel.runtimeconfig.json
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Invoicel.dll
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Invoicel.pdb
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\EPPlus.dll
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\EPPlus.Interfaces.dll
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\EPPlus.System.Drawing.dll
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\ExcelDataReader.dll
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.dll
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.Json.dll
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Office.Interop.Excel.dll
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\System.Data.OleDb.dll
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\System.Diagnostics.PerformanceCounter.dll
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\System.Security.Cryptography.Pkcs.dll
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Data.OleDb.dll
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Diagnostics.PerformanceCounter.dll
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.csproj.AssemblyReference.cache
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Properties.Resources.resources
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Views.AnalyseScreen.resources
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Views.ComputingScreen.resources
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Views.DataScreen.resources
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Views.HistoryScreen.resources
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Invoicel.resources
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Views.Popup.CustomerUpdatePopUp.resources
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.csproj.GenerateResource.cache
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.AssemblyInfoInputs.cache
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.AssemblyInfo.cs
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.csproj.CoreCompileInputs.cache
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.csproj.CopyComplete
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.dll
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\refint\Invoicel.dll
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.pdb
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.genruntimeconfig.cache
+C:\Users\Momo-\OneDrive\Documents\Année 2023-2024\BAC3\Q5\Analyse et gestion de projets\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\ref\Invoicel.dll
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.dll
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\refint\Invoicel.dll
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.pdb
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Invoicel.exe
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Invoicel.deps.json
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Invoicel.runtimeconfig.json
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Invoicel.dll
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Invoicel.pdb
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\EPPlus.dll
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\EPPlus.Interfaces.dll
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\EPPlus.System.Drawing.dll
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\ExcelDataReader.dll
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.dll
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.Json.dll
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.Primitives.dll
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.IO.RecyclableMemoryStream.dll
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Office.Interop.Excel.dll
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\System.Configuration.ConfigurationManager.dll
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\System.Data.OleDb.dll
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\System.Diagnostics.PerformanceCounter.dll
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\System.Security.Cryptography.Pkcs.dll
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\System.Security.Cryptography.ProtectedData.dll
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Data.OleDb.dll
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Diagnostics.PerformanceCounter.dll
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Security.Cryptography.Pkcs.dll
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.csproj.AssemblyReference.cache
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Properties.Resources.resources
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Views.AnalyseScreen.resources
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Views.ComputingScreen.resources
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Views.DataScreen.resources
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Views.HistoryScreen.resources
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Invoicel.resources
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Views.Popup.CustomerUpdatePopUp.resources
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.csproj.GenerateResource.cache
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.GeneratedMSBuildEditorConfig.editorconfig
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.AssemblyInfoInputs.cache
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.AssemblyInfo.cs
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.csproj.CoreCompileInputs.cache
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.sourcelink.json
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.csproj.CopyComplete
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.genruntimeconfig.cache
+D:\projet 2\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\ref\Invoicel.dll
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Invoicel.exe
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Invoicel.deps.json
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Invoicel.runtimeconfig.json
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Invoicel.dll
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Invoicel.pdb
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\EPPlus.dll
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\EPPlus.Interfaces.dll
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\EPPlus.System.Drawing.dll
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\ExcelDataReader.dll
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.dll
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.Json.dll
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Office.Interop.Excel.dll
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\System.Data.OleDb.dll
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\System.Diagnostics.PerformanceCounter.dll
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\System.Security.Cryptography.Pkcs.dll
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\System.Security.Cryptography.ProtectedData.dll
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Data.OleDb.dll
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Diagnostics.PerformanceCounter.dll
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.csproj.AssemblyReference.cache
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Properties.Resources.resources
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Views.AnalyseScreen.resources
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Views.ComputingScreen.resources
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Views.DataScreen.resources
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Views.HistoryScreen.resources
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Invoicel.resources
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Views.Popup.CustomerUpdatePopUp.resources
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.csproj.GenerateResource.cache
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.AssemblyInfoInputs.cache
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.AssemblyInfo.cs
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.csproj.CoreCompileInputs.cache
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.csproj.CopyComplete
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.dll
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\refint\Invoicel.dll
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.pdb
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.genruntimeconfig.cache
+C:\Users\YasNab\Desktop\SamouraiGIT\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\ref\Invoicel.dll
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Invoicel.exe
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Invoicel.deps.json
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Invoicel.runtimeconfig.json
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Invoicel.dll
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Invoicel.pdb
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\EPPlus.dll
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\EPPlus.Interfaces.dll
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\EPPlus.System.Drawing.dll
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\ExcelDataReader.dll
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.dll
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.Configuration.Json.dll
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Extensions.Primitives.dll
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.IO.RecyclableMemoryStream.dll
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\Microsoft.Office.Interop.Excel.dll
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\System.Configuration.ConfigurationManager.dll
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\System.Data.OleDb.dll
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\System.Diagnostics.PerformanceCounter.dll
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\System.Security.Cryptography.Pkcs.dll
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\System.Security.Cryptography.ProtectedData.dll
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Data.OleDb.dll
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Diagnostics.PerformanceCounter.dll
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Security.Cryptography.Pkcs.dll
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.csproj.AssemblyReference.cache
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Properties.Resources.resources
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Views.AnalyseScreen.resources
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Views.ComputingScreen.resources
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Views.DataScreen.resources
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Views.HistoryScreen.resources
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Invoicel.resources
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.Views.Popup.CustomerUpdatePopUp.resources
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.csproj.GenerateResource.cache
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.AssemblyInfoInputs.cache
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.AssemblyInfo.cs
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.csproj.CoreCompileInputs.cache
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.sourcelink.json
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.csproj.CopyComplete
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.dll
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\refint\Invoicel.dll
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.pdb
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\Invoicel.genruntimeconfig.cache
+D:\Project II\BAC3-2023-PRJ-G1\Invoicel\obj\Debug\net6.0-windows\ref\Invoicel.dll
